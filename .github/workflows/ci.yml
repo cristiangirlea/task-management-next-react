@@ -5,8 +5,10 @@ name: CI
 # request from a fork, whose code must not reach those runners.
 on:
   push:
+    paths-ignore: ['*.md', 'docs/**.md']
     branches: [master]
   pull_request:
+    paths-ignore: ['*.md', 'docs/**.md']
   workflow_dispatch:
     inputs:
       api_ref:
